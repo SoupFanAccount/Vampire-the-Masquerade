@@ -1,0 +1,19 @@
+---
+tags:
+  - "#Item"
+---
+- Found in [[Wendy's apartment]]
+- Taken to Kødbyen first
+- Taken to Anders's apartment to be hacked
+- Found on it:
+	- Signal:
+		- **PidgeonPower** - [[Wendy]]
+		- **LonelyNightinggale** - short convo, mention of ==🔴3rd prophecy== not happening yet, mention of placing [[The book|a package]] in a [[The windmill house|house by a windmill]]
+			- Has unfriended PidgeonPower by October 6th
+		- **Andrimnir** - Times as locations, "delete that, we do not say that word here", mention of not showing up to a meeting
+	- Excel sheet that appears to hold food inventory
+		- Fruit in different religions hold various meanings
+	- Search history
+		- Regularly deleted
+		- Vintage shops
+		- Netflix
