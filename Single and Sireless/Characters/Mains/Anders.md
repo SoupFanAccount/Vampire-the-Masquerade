@@ -209,7 +209,7 @@ We meet back at [[the Youth House]] to talk to [[Rudy]] about [[the Thin-bloods]
 
 We go and ask [[Filippa]] about [[Carla]]. She thinks that [[Carla]] was around in 1896 and talked to [[Wendy]] about “[[Laptop|the Great Tragedies]]", [[The book#The Great Fire of 1896|the Great Fire]] was the Second Great [[Laptop|Tragedy]]. In the First Great [[Laptop|Tragedy]], a bunch of kindred lost their minds all over the city spontaneously. The Second Great [[Laptop|Tragedy]], a bunch of supernatural fires erupted across a lot of havens. [[Filippa]] also says that if [[Carla]] finds out what [[Wendy]] died, she is gonna be pissed. 
 
-Vivian was told that [[Wendy]] was connected to [[Remus|her sire]] and she was told this by [[Wacko]] (AKA Micah Rygaard). ==🔴He might be going to [[the Thin-blood]] party on Saturday== and he is likely [[the Thin-bloods|a Thinblood]] himself, cause he is seeking out drugs but also he worked with [[Remus|Vivian’s sire]] 30 years ago and he looks around 20 years old.
+Vivian was told that [[Wendy]] was connected to [[Remus|her sire]] and she was told this by [[Wacko]] (AKA Micah Rygaard). ==🔴He might be going to [[the Thin-bloods]] party on Saturday== and he is likely [[the Thin-bloods|a Thinblood]] himself, cause he is seeking out drugs but also he worked with [[Remus|Vivian’s sire]] 30 years ago and he looks around 20 years old.
 
 ## October 7th - Wednesday (edit)
 - Anders goes to [[Bjarne|the Old Times Bar]] to find out who hired him
